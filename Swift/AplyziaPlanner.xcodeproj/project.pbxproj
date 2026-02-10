@@ -1,0 +1,12 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		/* Xcode project file for Aplyzia Planner */
+		/* This is a Swift-only iOS/iPadOS application */
+	};
+	rootObject = ProjectRoot;
+}
